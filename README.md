@@ -1,5 +1,10 @@
 # screen-overlay
 
+[![License: MIT](https://img.shields.io/github/license/tuancookiez-hub/hermes-screen-overlay)](https://github.com/tuancookiez-hub/hermes-screen-overlay/blob/main/LICENSE)
+[![Python](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-screen-overlay)](https://github.com/tuancookiez-hub/hermes-screen-overlay)
+[![Hermes plugin](https://img.shields.io/badge/Hermes-plugin-blueviolet)](https://hermes-agent.nousresearch.com/)
+[![Last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-screen-overlay/main)](https://github.com/tuancookiez-hub/hermes-screen-overlay/commits/main)
+
 ![A numbered step ring on a Settings switch, with the floating step card](docs/images/banner.png)
 
 **Screen Overlay gives Hermes the ability to draw on your screen.**
